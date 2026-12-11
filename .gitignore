@@ -1,0 +1,14 @@
+# Arduino / build output
+build/
+*.elf
+*.bin
+*.map
+
+# Claude Code per-machine settings
+.claude/settings.local.json
+
+# Editor / OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
