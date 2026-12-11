@@ -52,8 +52,8 @@ const unsigned long FLASH_HALF_PERIOD = 500;   // 1 Hz flash
 
 // ----------------------------------------------------------
 // AUDIO (MAX98357A) - Button unit only.
-// !! VERIFY these three GPIOs are actually free on your board before
-// !! flashing - I haven't got the ESP32-RELAY04 pinout to check against.
+// These three GPIOs work on the ESP32-RELAY04 board this was built on.
+// If your relay board is different, check they are free before flashing.
 // ----------------------------------------------------------
 #define I2S_BCLK_PIN 27
 #define I2S_LRC_PIN  14
