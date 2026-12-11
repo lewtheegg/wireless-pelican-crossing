@@ -2,12 +2,16 @@
 
 A working UK pelican crossing built from three cheap ESP32 relay boards. There is a set of traffic lights, a red/green man and a push-button box with a WAIT panel and beeper. The three boxes talk to each other over the air, so the only wires they need are for power. A phone page lets you watch and control it.
 
-<p align="center"><img src="media/controller-demo.gif" alt="The phone control page running a full crossing: green, WAIT, amber, red, green man, flashing, back to green" width="380"></p>
-<p align="center"><em>The phone control page through one full crossing, at real speed.</em></p>
-
-<!-- Real footage of the lights goes here, e.g. media/real-crossing.gif -->
-
-**Try it without any hardware:** open [`simulator/index.html`](simulator/index.html) in a browser. Save the file, or download the repo as a ZIP, then double-click it. It is the controller's own page with a pretend button unit behind it, using the same timings and beeps.
+<table align="center">
+  <tr>
+    <td align="center"><img src="media/real-crossing.gif" alt="The real traffic light, red/green man and button box going through a crossing" width="400"></td>
+    <td align="center"><img src="media/controller-demo.gif" alt="The phone control page running a full crossing: green, WAIT, amber, red, green man, flashing, back to green" width="300"></td>
+  </tr>
+  <tr>
+    <td align="center"><em>The real thing: amber, red, green man, flashing, back to green.</em></td>
+    <td align="center"><em>The phone control page through one crossing, at real speed.</em></td>
+  </tr>
+</table>
 
 It's good for props, film sets, escape rooms, model villages, road-safety lessons, or just bringing a set of salvaged traffic lights back to life.
 
@@ -166,8 +170,6 @@ Everything you're likely to want to change is near the top of the sketch:
 | Wi-Fi name, password, channel | `AP_SSID`, `AP_PASSWORD`, `WIFI_CHANNEL` |
 | Pins | `RELAY_1`–`RELAY_4`, `INPUT_BUTTON_PIN`, `I2S_*_PIN` |
 
-After changing the sketch, run `python tools/make_simulator.py` to rebuild the simulator. It copies the control page and timings straight out of the sketch, so the simulator always matches.
-
 ## Safety
 
 - **Mains voltage.** Many real traffic light heads run on 230 V, and these relay boards can switch it. Mains wiring can kill. If you aren't qualified, use low-voltage LED lamps (12 V or 24 V) instead. If you do use mains, put everything in a closed, earthed enclosure.
@@ -179,8 +181,6 @@ After changing the sketch, run `python tools/make_simulator.py` to rebuild the s
 | Path | What it is |
 |---|---|
 | `wireless-pelican-crossing.ino` | The whole sketch: all three roles, the phone page and the sequence |
-| `simulator/index.html` | Browser simulator, generated from the sketch |
-| `tools/make_simulator.py` | Rebuilds the simulator from the sketch |
 | `media/` | GIFs for this README |
 
 ## Licence
