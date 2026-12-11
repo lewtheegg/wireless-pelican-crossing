@@ -2,16 +2,8 @@
 
 A working UK pelican crossing built from three cheap ESP32 relay boards. There is a set of traffic lights, a red/green man and a push-button box with a WAIT panel and beeper. The three boxes talk to each other over the air, so the only wires they need are for power. A phone page lets you watch and control it.
 
-<table align="center">
-  <tr>
-    <td align="center"><img src="media/real-crossing.gif" alt="The real traffic light, red/green man and button box going through a crossing" width="400"></td>
-    <td align="center"><img src="media/controller-demo.gif" alt="The phone control page running a full crossing: green, WAIT, amber, red, green man, flashing, back to green" width="300"></td>
-  </tr>
-  <tr>
-    <td align="center"><em>The real thing: amber, red, green man, flashing, back to green.</em></td>
-    <td align="center"><em>The phone control page through one crossing, at real speed.</em></td>
-  </tr>
-</table>
+<p align="center"><img src="media/crossing-synced.gif" alt="The real traffic light, red/green man and button box going through a crossing, next to the phone control page showing the same lamps at the same moment" width="740"></p>
+<p align="center"><em>The real lights (left) and the phone control page (right), in step: amber, all red, green man, flashing, back to green.</em></p>
 
 It's good for props, film sets, escape rooms, model villages, road-safety lessons, or just bringing a set of salvaged traffic lights back to life.
 
